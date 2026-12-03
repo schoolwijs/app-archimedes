@@ -4,7 +4,7 @@
   "title": "Archimedes' Botenlab",
   "summary": "Laad een boot vol en ontdek wanneer ze blijft drijven en wanneer ze zinkt.",
   "description": "Een speels botenlab over de wet van Archimedes. Leerlingen kiezen een boot en een vloeistof, laden er spulletjes in en zien in een maatbeker hoeveel water de boot opzij duwt. Een weegschaal vergelijkt het gewicht omlaag met de duwkracht van het water omhoog. Vijf ontdekkingsmissies dagen hen uit om te laten zinken, te redden en te vergelijken.",
-  "cover": "schoolwijs/cover.jpg",
+  "cover": "schoolwijs/cover.svg",
   "languages": ["nl", "en"],
   "grades": ["3", "4"],
   "subjects": ["wereldorientatie"],
