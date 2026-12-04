@@ -8,7 +8,7 @@ Deze map maakt van Archimedes' Boat Lab een app op Schoolwijs. Alles wat Schoolw
 | `schoolwijs.json` | manifest: titel, leerjaren, vakken, de 5 missies als milestones, `uses: ["storage"]` |
 | `cover.svg` | de tekening op de kaart in Schoolwijs |
 | `adapter.js` | verbindt het spel met Schoolwijs, enkel binnen de Schoolwijs-speler |
-| `schoolwijs.css` | de zelf gehoste fonts en "minder animatie" |
+| `schoolwijs.css` | de zelf gehoste fonts, "minder animatie" en een indeling die in het scherm past |
 | `fonts/` | Fredoka en Nunito (SIL OFL), omdat de sandbox Google Fonts blokkeert |
 
 ## Wat de adapter doet
